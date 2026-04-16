@@ -486,56 +486,22 @@ FW_VERSIONS = {
     ],
   },
   CAR.GENESIS_G70: {
-    (Ecu.fwdRadar, 0x7d0, None): [
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.01 96400-G9100         ',
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.02 96400-G9100         ',
-    ],
-    (Ecu.eps, 0x7d4, None): [
-      b'\xf1\x00IK  MDPS R 1.00 1.06 57700-G9420 4I4VL106',
-    ],
-    (Ecu.fwdCamera, 0x7c4, None): [
-      b'\xf1\x00IK  MFC  AT USA LHD 1.00 1.01 95740-G9000 170920',
-    ],
-  },
-  CAR.GENESIS_G70_2020: {
-    (Ecu.eps, 0x7d4, None): [
-      b'\xf1\x00IK  MDPS R 1.00 1.06 57700-G9220 4I2VL106',
-      b'\xf1\x00IK  MDPS R 1.00 1.07 57700-G9220 4I2VL107',
-      b'\xf1\x00IK  MDPS R 1.00 1.07 57700-G9420 4I4VL107',
-      b'\xf1\x00IK  MDPS R 1.00 1.08 57700-G9200 4I2CL108',
-      b'\xf1\x00IK  MDPS R 1.00 1.08 57700-G9420 4I4VL108',
-      b'\xf1\x00IK  MDPS R 1.00 5.09 57700-G9520 4I4VL509',
-    ],
-    (Ecu.fwdRadar, 0x7d0, None): [
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.01 96400-G9100         ',
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.02 96400-G9100         ',
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.02 96400-G9100         \xf1\xa01.02',
-      b'\xf1\x00IK__ SCC FHCUP      1.00 1.00 99110-G9300         ',
-      b'\xf1\x00IK__ SCC FHCUP      1.00 1.02 96400-G9000         ',
-    ],
-    (Ecu.fwdCamera, 0x7c4, None): [
-      b'\xf1\x00IK  MFC  AT KOR LHD 1.00 1.01 95740-G9000 170920',
-      b'\xf1\x00IK  MFC  AT USA LHD 1.00 1.01 95740-G9000 170920',
-      b'\xf1\x00IK  MFC  AT USA LHD 1.00 1.04 99211-G9000 220401',
-    ],
-  },
-  CAR.GENESIS_G80: {
-    (Ecu.fwdRadar, 0x7d0, None): [
-      b'\xf1\x00DH__ SCC F-CU-      1.00 1.01 96400-B1110         ',
-      b'\xf1\x00DH__ SCC F-CUP      1.00 1.01 96400-B1120         ',
-      b'\xf1\x00DH__ SCC F-CUP      1.00 1.02 96400-B1120         ',
-      b'\xf1\x00DH__ SCC FHCUP      1.00 1.01 96400-B1110         ',
-    ],
-    (Ecu.fwdCamera, 0x7c4, None): [
-      b'\xf1\x00DH  LKAS AT EUR LHD 1.01 1.01 95895-B1500 161014',
-      b'\xf1\x00DH  LKAS AT KOR LHD 1.01 1.01 95895-B1500 161014',
-      b'\xf1\x00DH  LKAS AT KOR LHD 1.01 1.02 95895-B1500 170810',
-      b'\xf1\x00DH  LKAS AT USA LHD 1.01 1.01 95895-B1500 161014',
-      b'\xf1\x00DH  LKAS AT USA LHD 1.01 1.02 95895-B1500 170810',
-      b'\xf1\x00DH  LKAS AT USA LHD 1.01 1.03 95895-B1500 180713',
-      b'\xf1\x00DH  LKAS AT USA LHD 1.01 1.04 95895-B1500 181213',
-    ],
-  },
+  (Ecu.fwdRadar, 0x7d0, None): [
+    b'\xf1\x00IK__ SCC F-CUP 1.00 1.01 96400-G9100 ',
+    b'\xf1\x00IK__ SCC F-CUP 1.00 1.02 96400-G9100 ',
+    b'\xf1\x00IK__ SCC FHCUP      1.00 1.00 96400-G9000         ',
+  ],
+
+  (Ecu.eps, 0x7d4, None): [
+    b'\xf1\x00IK MDPS R 1.00 1.06 57700-G9420 4I4VL106',
+    b'\xf1\x00IK  MDPS R 1.00 1.06 57700-G9400 4I4CL106',
+  ],
+
+  (Ecu.fwdCamera, 0x7c4, None): [
+    b'\xf1\x00IK MFC AT USA LHD 1.00 1.01 95740-G9000 170920',
+    b'\xf1\x00IK  MFC  AT KOR LHD 1.00 1.01 95740-G9000 170920',
+  ],
+},
   CAR.GENESIS_G80_2ND_GEN_FL: {
     (Ecu.fwdRadar, 0x7d0, None): [
       b'\xf1\x00RG3_ SCC -----      1.00 1.02 99110-T1120         ',
