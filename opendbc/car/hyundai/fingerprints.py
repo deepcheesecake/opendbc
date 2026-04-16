@@ -486,17 +486,22 @@ FW_VERSIONS = {
     ],
   },
   CAR.GENESIS_G70: {
-    (Ecu.fwdRadar, 0x7d0, None): [
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.01 96400-G9100         ',
-      b'\xf1\x00IK__ SCC F-CUP      1.00 1.02 96400-G9100         ',
-    ],
-    (Ecu.eps, 0x7d4, None): [
-      b'\xf1\x00IK  MDPS R 1.00 1.06 57700-G9420 4I4VL106',
-    ],
-    (Ecu.fwdCamera, 0x7c4, None): [
-      b'\xf1\x00IK  MFC  AT USA LHD 1.00 1.01 95740-G9000 170920',
-    ],
-  },
+  (Ecu.fwdRadar, 0x7d0, None): [
+    b'\xf1\x00IK__ SCC F-CUP 1.00 1.01 96400-G9100 ',
+    b'\xf1\x00IK__ SCC F-CUP 1.00 1.02 96400-G9100 ',
+    b'\xf1\x00IK__ SCC FHCUP      1.00 1.00 96400-G9000         ',
+  ],
+
+  (Ecu.eps, 0x7d4, None): [
+    b'\xf1\x00IK MDPS R 1.00 1.06 57700-G9420 4I4VL106',
+    b'\xf1\x00IK  MDPS R 1.00 1.06 57700-G9400 4I4CL106',
+  ],
+
+  (Ecu.fwdCamera, 0x7c4, None): [
+    b'\xf1\x00IK MFC AT USA LHD 1.00 1.01 95740-G9000 170920',
+    b'\xf1\x00IK  MFC  AT KOR LHD 1.00 1.01 95740-G9000 170920',
+  ],
+},
   CAR.GENESIS_G70_2020: {
     (Ecu.eps, 0x7d4, None): [
       b'\xf1\x00IK  MDPS R 1.00 1.06 57700-G9220 4I2VL106',
